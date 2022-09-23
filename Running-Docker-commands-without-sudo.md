@@ -18,7 +18,7 @@ To bypass typing sudo every time. Adding the user to the docker group grants pri
 
 3. Enable the new settings with:
 
-`su - [user]'
+`su - [user]`
 
 
 4. Lastly, check to confirm the user is now a part of the docker group by running:
